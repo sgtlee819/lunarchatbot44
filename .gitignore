@@ -1,0 +1,15 @@
+# 환경변수 파일
+.env
+
+# Python 캐시
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# VSCode 설정
+.vscode/
+
+# Streamlit 캐시
+.streamlit/secrets.toml
+.streamlit/cache/
